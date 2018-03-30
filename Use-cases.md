@@ -1,3 +1,4 @@
 1. As a user I want to define 'concepts' to use them later in quiz.
 2. As a user, when I define 'concept' I want to 'name' it and provide 'definition'.
-3. As a a user, when I define 'concept' I want to provide zero to many 'keywords' related to the 'concept'.
+3. As a user, when I define 'concept' I want to provide zero to many 'keywords' related to the 'concept'.
+4. As a user, when I provide 'keywords' I want to be able to choose from list of existing 'keywords' to avoid duplicates ("Development" vs "Dev", etc) or create new 'keyword'.
