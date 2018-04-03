@@ -1,0 +1,1 @@
+1. Check --debug (shows what spring boot chooses, etc)
